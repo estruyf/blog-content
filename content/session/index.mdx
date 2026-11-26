@@ -1,59 +1,68 @@
 ---
-title: Session details
+title: Speaker kit
 slug: /sessions/
 date: 2019-11-13T13:11:24.419Z
 fmContentType: page
-lastmod: 2022-01-22T09:02:19.968Z
+lastmod: 2026-11-26T15:00:00.000Z
 preview: /social/9a0f33bc-3cf3-4864-be67-6c724eb54b5b.png
 ---
 
-import Caption from '../../../src/components/Caption.astro';
+import CopyBlock from '../../../src/components/speaking/CopyBlock.astro';
+import SessionCard from '../../../src/components/speaking/SessionCard.astro';
 
-## Additional information
+## Short bio
 
-- Role: Lead DevTools Engineer
-- Company: Struyf Consulting
-- Location: Belgium
-- Website: `https://www.eliostruyf.com`
-- Github: `https://github.com/estruyf`
-- LinkedIn: `https://linkedin.com/in/estruyf`
-- Twitter: `https://twitter.com/eliostruyf`
-- GitHub Star: `https://stars.github.com/profiles/estruyf/`
-- MVP Nr: `5001411`
-- Google Developer Experts: `https://developers.google.com/profile/u/eliostruyf`
+<CopyBlock label="Copy short bio">
 
-## Picture
+Elio Struyf builds tools for developers and talks about how we work. He is an independent Microsoft 365 architect from Belgium, creator of Seshboard, Demo Time and Front Matter CMS, and a Microsoft MVP, GitHub Star and Google Developer Expert. Lately, his talks are about working with AI coding agents: what they speed up, and what they cost our focus.
 
-<Caption src="/images/eliostruyf_2024.webp" description="Link: <https://www.eliostruyf.com/images/eliostruyf_2024.jpg>" />
-
-## Short Bio
-
-Elio Struyf is an award-winning Engineering Lead with over a decade of experience in information technology. He is an eleven-time Microsoft MVP, five-time GitHub Star, and four-time Google Developer Expert. Elio is a respected speaker at major tech events across Europe, sharing his expertise in Microsoft 365, DevOps, Testing, and Cloud technologies. He maintains various open-source projects like for example Demo Time and Front Matter CMS.
+</CopyBlock>
 
 ## Bio
 
-Elio Struyf is a dynamic and award-winning Engineering Lead, renowned for his expertise and passion in the tech community. With over a decade of experience, Elio has become a trusted thought leader, captivating public speaker, and influential figure in the world of information technology.
+<CopyBlock label="Copy bio">
 
-Throughout his career, Elio has been a sought-after speaker, gracing stages in cities like Barcelona, London, Paris, and Stockholm. His engaging talks cover a wide range of development topics, including Microsoft 365, SharePoint, and Azure DevOps. Elio's dedication and knowledge have earned him prestigious accolades, such as being an eleven-time Microsoft MVP, a five-time GitHub Star, and a four-time Google Developer Expert.
+Elio Struyf is an independent Microsoft 365 architect from Belgium who builds tools for developers. Through his company Struyf Consulting, he works with product teams on SharePoint Framework solutions, end-to-end testing with Playwright, CI/CD on GitHub, and bringing AI into existing products.
 
-As the President of BIWUG (Belgian Information Worker User Group) and the driving force behind Struyf Consulting, Elio continues to make a significant impact in the tech community. His independent consulting work allows him to share his expertise and insights with a broader audience.
+Next to his client work, he creates and maintains open-source developer tools, such as Front Matter CMS, a headless CMS that runs in Visual Studio Code, and Demo Time, a VS Code extension to script your coding demos. His newest app, Seshboard, lets you run and follow all your AI coding agents in one window.
 
-Elio's passion for technology and community is evident in his ongoing involvement in Microsoft-related events and conferences. He inspires, educates, and connects with technology professionals and developers across Europe, leaving a lasting impression wherever he goes.
+Elio has been a Microsoft MVP since 2015, and is a GitHub Star and Google Developer Expert. He has been blogging since 2010 and speaking since 2012, at events such as Microsoft Ignite, GitHub Universe, Techorama and ESPC. These days, his talks are about how we work with AI: what it speeds up, what it costs our focus, and the boundaries that help.
+
+</CopyBlock>
 
 ## Sessions
 
-### Test Automation with GitHub Actions and Playwright for Microsoft 365 solutions
+<SessionCard
+  title="The AI chaos beast in my head. What about yours?"
+  format="Talk + open mic"
+  length="60 minutes (30-minute talk, 30-minute open mic)"
+  audience="Anyone who works with AI"
+>
 
-- Level: `300`
-- Audience: `Developers`
-- length: `45-60 minutes`
+AI made us faster than ever. We run multiple agents at once, ship features in hours, and get Copilot summaries of every meeting and inbox. So why do so many of us end the day drained?
 
-GitHub Actions is a powerful tool for creating and running CI/CD pipelines. Playwright is a modern tool for end-to-end testing. In this session, you will learn how to combine these two tools to automate your testing process and improve the quality of your Microsoft 365 solutions. You will see how to set up GitHub Actions for running Playwright tests, handle test results and notifications, and follow best practices for test automation. By the end of this session, you will have the skills and confidence to implement test automation in your projects with GitHub Actions and Playwright.
+In this session, Elio shares what he discovered after two weeks away from the keyboard: how his notes turned into agents, how constant context switching took over his focus, and how “just one more prompt” became a habit. He connects his story to what research now shows about AI brain fry, attention and the brain, and to the pressure teams feel to deliver more because AI makes it possible.
 
-### Improve Your Presentation Skills by Scripting Your Live Coding Demos to Perfection
+This is not a talk against AI. It’s about how we use it, and the boundaries we need to keep using it well without losing our focus, our skills or our energy.
 
-- Level: `200`
-- Audience: `Everyone`
-- length: `10-30 minutes`
+The first 30 minutes are the talk. The second 30 minutes are an open mic: share your own experiences, struggles and what works for you. Because one thing is clear already: you are not alone in this.
 
-Join Elio for a talk on mastering live coding demos. Learn to script your demos for seamless, error-free execution using Visual Studio Code and the Demo Time extension. Ideal for anyone performing live coding at conferences, webinars, or team meetings, this session will help transform your presentations from stressful to impressive.
+This session is for anyone who works with AI.
+
+</SessionCard>
+
+<SessionCard
+  title="The AI chaos beast in your head"
+  format="Talk"
+  audience="Anyone who works with AI"
+>
+
+AI made us faster than ever. We run multiple agents at once, ship features in hours, and get Copilot summaries of every meeting and inbox. So why do so many of us end the day drained?
+
+In this session, Elio shares what he discovered after two weeks away from the keyboard: how his notes turned into agents, how constant context switching took over his focus, and how “just one more prompt” became a habit. He connects his story to what research now shows about AI brain fry, attention and the brain, and to the pressure teams feel to deliver more because AI makes it possible.
+
+This is not a talk against AI. It’s about how we use it, and the boundaries we need to keep using it well without losing our focus, our skills or our energy.
+
+This session is for anyone who works with AI.
+
+</SessionCard>
