@@ -45,8 +45,23 @@
         }
       },
       {
-        "session": "Building smarter: Bringing AI into your developer workflow",
-        "description": "AI isn’t just for chatbots. It’s changing how we build software. With so many AI tools available these days, it can feel overwhelming to know where to start. In this session, you’ll discover \"a\" way to integrate AI into your developer workflow, turning it into a true development partner for scaffolding new projects, generating documentation, writing tests, and optimizing CI/CD pipelines.\n\nI’ll share real examples of how I’ve integrated AI tools like GitHub Copilot, Bolt, GitHub Spark, and more into everyday development tasks, saving time while keeping control over quality. You’ll learn what works, what doesn’t, and how to find the right balance between automation and craftsmanship.\n\nExpect a mix of demos, practical tips, and insights that will help you start building smarter, not just faster, with AI at your side.",
+        "session": "The AI chaos beast in my head. What about yours?",
+        "description": "AI made us faster than ever. We run multiple agents at once, ship features in hours, and get Copilot summaries of every meeting and inbox. So why do so many of us end the day drained?\n\nIn this session, Elio shares what he discovered after two weeks away from the keyboard: how his notes turned into agents, how constant context switching took over his focus, and how “just one more prompt” became a habit. He connects his story to what research now shows about AI brain fry, attention and the brain, and to the pressure teams feel to deliver more because AI makes it possible.\n\nThis is not a talk against AI. It’s about how we use it, and the boundaries we need to keep using it well without losing our focus, our skills or our energy.\n\nThe first 30 minutes are the talk. The second 30 minutes are an open mic: share your own experiences, struggles and what works for you. Because one thing is clear already: you are not alone in this.\n\nThis session is for anyone who works with AI.",
+        "coSpeakers": [],
+        "date": "2026-12-02",
+        "endDate": "2026-12-02",
+        "event": "ESPC",
+        "location": "Amsterdam (NL)",
+        "link": "https://espc.tech/",
+        "reporting": {
+          "gde": false,
+          "mvp": false,
+          "github": false
+        }
+      },
+      {
+        "session": "Round table: Our 8-hour workday wasn’t built for +5 agents",
+        "description": "",
         "coSpeakers": [],
         "date": "2026-12-02",
         "endDate": "2026-12-02",
