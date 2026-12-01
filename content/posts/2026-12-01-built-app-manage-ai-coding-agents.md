@@ -17,7 +17,7 @@ tags:
 
 Earlier this year, my desk looked like this: a terminal with five Claude Code sessions, GitHub Copilot in VS Code, a browser full of pull requests, and my phone next to it, in case one of the agents needed me. I was busy all day, but at the end of the day, I wasn't sure what I had finished.
 
-I decided to build my own solution. That became Seshboard, a free and open-source app for Mac, Windows and Linux that runs all my AI coding sessions in one window. This is the story of why I built it, in seven parts.
+I decided to build my own solution. That became [Seshboard](https://seshboard.app), a free and open-source app for Mac, Windows and Linux that runs all my AI coding sessions in one window. This is the story of why I built it, in seven parts.
 
 ## My Claude accounts in one place
 
