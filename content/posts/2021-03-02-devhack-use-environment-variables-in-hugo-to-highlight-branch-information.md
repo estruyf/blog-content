@@ -21,7 +21,7 @@ For the new documentation website of [Doctor](https://getdoctor.io), I wanted to
 
 The beta banner looks like this:
 
-{{< caption-new "/uploads/2021/03/doctor1.png" "Difference between production and beta documentation site" "3822" >}}
+{{< caption-new "/uploads/2021/03/doctor1.png" "Difference between production and beta documentation site" "3822"  "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAFCAYAAAB8ZH1oAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAmklEQVR4nE2KOwrCQABEc0C1tYjgCcSDaQrBX7QQG0VvELBQCGgUYlyym99uniRGsRhm3vCs9m5K77hicHDp7+d0tg6txQh7PWG4mWEvHbruGEsXBTJJ8C8nEhmTZhlhqrgpiXf2COKIZ55iGWN4xAJfRIRKUrEuNIGIuL5C7rHAaPMRy7L8RWtdh4ar1qYRq6HyrO6v+P9VzhuxLLfbLD7VZgAAAABJRU5ErkJggg==" "3822" "2020" >}}
 
 ## My approach
 
@@ -33,7 +33,7 @@ To achieve the same in Hugo, you will need to create an environment variable pre
 
 I created a `HUGO_GIT_COMMIT_REF` variable for the' doctor' site, linked to `VERCEL_GIT_COMMIT_REF`, which passes me the branch name.
 
-{{< caption-new "/uploads/2021/03/doctor2.png" "Environment variable on Vercel used in Hugo" "767" >}}
+{{< caption-new "/uploads/2021/03/doctor2.png" "Environment variable on Vercel used in Hugo" "767"  "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAABCAYAAADn9T9+AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR4nGP49evX//fv3/9/9+7d/x8/foDxz58////58weMQWyQGgAbFyb4JBF9dQAAAABJRU5ErkJggg==" "767" "88" >}}
 
 In the theme for Hugo, I retrieve the environment variable and check if it is not equal to the `main` branch. When that happens, the build will generate the static site with the beta message included.
 

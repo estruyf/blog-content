@@ -1043,6 +1043,23 @@
           }
         },
         "2026": {
+          "12": {
+            "blog-content-seshboard.jpg": {
+              "alt": "Blog content overview in Seshboard via the canvas feature",
+              "caption": "Blog content overview in Seshboard via the canvas feature",
+              "title": "Blog content overview in Seshboard via the canvas feature"
+            },
+            "pr-dashboard-seshboard.jpg": {
+              "alt": "PR dashboard in Seshboard via the canvas featurea",
+              "caption": "PR dashboard in Seshboard via the canvas featurea",
+              "title": "PR dashboard in Seshboard via the canvas featurea"
+            },
+            "slides-overview-seshboard.jpg": {
+              "alt": "Demo Time slides overview in Seshboard via the canvas featurea",
+              "caption": "Demo Time slides overview in Seshboard via the canvas featurea",
+              "title": "Demo Time slides overview in Seshboard via the canvas featurea"
+            }
+          },
           "01": {
             "ghostwriter-app.gif": {
               "alt": "The Ghostwriter app",
