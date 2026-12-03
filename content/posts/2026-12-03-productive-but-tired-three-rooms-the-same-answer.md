@@ -27,9 +27,9 @@ In every room, I asked the audience the same questions. I expected a few nods. I
 
 The beast was very clear to me after a bike vacation. I spent two weeks on the bike, with no stress at all. On the first day back at work, all the stress was back.
 
-I wrote about that moment in [The AI chaos beast in your head](https://www.eliostruyf.com/ai-chaos-beast-head/), I had to come up with a plan for myself to set boundaries, and to safeguard them. The post quickly became a talk. I started to read studies, and was convinced that it would be a good topic to talk about at events. I had my story and slides ready even before I submitted it.
+I wrote about that moment in [The AI chaos beast in your head](https://www.eliostruyf.com/ai-chaos-beast-head/). I had to come up with a plan for myself to set boundaries, and to safeguard them. The post quickly became a talk. I started to read studies, and was convinced that it would be a good topic to talk about at events. I had my story and slides ready even before I submitted it.
 
-While building the talk, I kept coming back to one question: is it just me? I could have told my own story and left it there, but I wanted to know if other people felt the same. After the first time presenting it, there was a lot of recognization and it started a good conversation in the room.
+While building the talk, I kept coming back to one question: is it just me? I could have told my own story and left it there, but I wanted to know if other people felt the same. After the first time presenting it, there was a lot of recognition and it started a good conversation in the room.
 
 In this post, I wanted to share what I learned presenting it, telling more about my story with AI, and some tips that you can try when you work with AI agents.
 
@@ -54,8 +54,8 @@ I think people all over the world experience the same thing. Three rooms can't p
 One of the questions was: how do you feel after a full day of working with AI?
 
 - 60% said "productive but tired"
-- **17%** said **tired or drained**, in some form
-- Only about 10% said energised
+- 17% said "drained"
+- Only 11% said energised
 
 That first answer is my day as well, but before the previous blog post, I was part of the group that felt tired or drained.
 
@@ -65,7 +65,7 @@ To me, this feels slower than burnout. It's a daily wear that comes back the nex
 
 In the talk, I show this with a simple chart. The 8-hour workday assumes your focus lasts 8 hours, although we all know that 8 hours of focus is never realistic. With five agents running, my fuel runs out at 15:00. That chart is an illustration of how it feels to me, not data. [Harvard Business Review](https://hbr.org/2026/03/when-using-ai-leads-to-brain-fry) calls this feeling brain fry.
 
-These numbers are scary, because they show how common this feeling is among people working with AI and how close many of us are to reaching our mental limits each day. This all comes from the amount of agents we are trying to manage. The more agents, the more interruptions we face. Each interruption is a **context switch** that drains mental fuel.
+These numbers are scary, because they show how common this feeling is among people working with AI and how close many of us are to reaching our mental limits each day. This all comes from the number of agents we are trying to manage. The more agents, the more interruptions we face. Each interruption is a **context switch** that drains mental fuel.
 
 {{< caption-new "/uploads/2026/12/8-hours-built-humans.webp" "Can we still do an 8-hour day with AI agents?"  "data:image/jpeg;base64,UklGRjIAAABXRUJQVlA4ICYAAADQAQCdASoKAAYAAUAmJaQAAxZiYkcAAAD+/rrjjONOdjPdrZoAAA==" "2000" "1250" >}}
 
@@ -83,17 +83,17 @@ Then I asked what people do while an agent works. Only 14% take a break. Everyon
 
 {{< caption-new "/uploads/2026/12/chaos-beast-poll-05-while-agent-works.webp" "What do you do while an agent works?"  "data:image/jpeg;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoKAAYAAUAmJaQAAujdV9xoAAD+/niul5SVWTYkuUVxiRAq9OfPKJlC8G2OAAAA" "2000" "1250" >}}
 
-That waiting time could be a break. Most of us fill it with more switching instead, and in the talk I show how each switch burns keeps burning the mental fuel we need to stay productive.
+That waiting time could be a break. Most of us fill it with more switching instead, and in the talk I show how each switch keeps burning the mental fuel we need to stay productive.
 
 People's openness surprised me more than any number. As I shared my personal story, people started to see the similarities with their own lives, and they started sharing too. I also saw that people are creating their own ways of working. During the chats in the rooms, there are people that actually take real breaks each hour. Not only when an agent is waiting for input, but as a regular practice to recharge and stay productive.
 
-Another idea that was said is to **Let agents create tasks in your project management system.** Instead of using agents as your notebook, and spawning new work every time you have an idea, let the agent file it as a task. You get a backlog of future things to work on, instead of more work right now.
+Another idea from the room: let agents create tasks in your project management system. Instead of using agents as your notebook, and spawning new work every time you have an idea, let the agent file it as a task. You get a backlog of future things to work on, instead of more work right now.
 
 For me this became my later list in my notebook again as writing always gave me a bit of a relaxed feeling. It is also a habit I needed to rebuild, as my notes became my agents. When I had an idea, it was much easier to open a new session, than to write it down in my notebook.
 
 ### AI estimations are incorrect
 
-The biggest issue for me is the estimations on a task AI gives. For example, I had a simpel task for the AI, let it work on it, and afterwards ask for the estimation of how long it would take. 
+The biggest issue for me is the estimations on a task AI gives. For example, I had a simple task for the AI, let it work on it, and afterwards ask for the estimation of how long it would take. 
 
 - The work itself: 15 minutes
 - The AI estimation: 5 to 7 working days
@@ -107,15 +107,15 @@ After I let an agent review all its past sessions, I asked it to do the same est
 
 ## Looks good to me (I didn't read it)
 
-**89%** of people accept a change from an agent without really reading it, at least sometimes.
+**90%** of people accept a change from an agent without really reading it, at least sometimes.
 
 {{< caption-new "/uploads/2026/12/chaos-beast-poll-07-accept-without-reading.webp" "Do you accept an agent&#39;s change without really reading it?"  "data:image/jpeg;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoKAAYAAUAmJaQAAueLBCxIAAD+/pH/jO/MztUDDrqTMffXri0MmaS4Id4AZwAA" "2000" "1250" >}}
 
 AI likes to be very chatty and that gives you an overload of information. When you are tired, it becomes even harder to process everything, and you end up accepting changes without fully reading them.
 
-When you are tired, you read less and you make more mistakes. That is the point where you have to tell yourself: stop, take a break, get energized, and continue. To add some buzz word in the post, this is where you bring in the human-in-the-Loop concept. If you want to keep control, try to keep reviewing what the agent did to keep an understanding of the changes it makes.
+When you are tired, you read less and you make more mistakes. That is the point where you have to tell yourself: stop, take a break, get energized, and continue. To add some buzz word in the post, this is where you bring in the human-in-the-loop concept. If you want to keep control, try to keep reviewing what the agent did to keep an understanding of the changes it makes.
 
-I must admit, I'm part of that 89%. Agents are getting much better, so I need to coordinate them less. The more you use it, the better it understands you, the less you have to intervene manually. It all comes to its memory that it builds over time. 
+I must admit, I'm part of that 90%. Agents are getting much better, so I need to coordinate them less. The more you use it, the better it understands you, the less you have to intervene manually. It all comes down to its memory that it builds over time. 
 
 A tip is to let your agent review what it did over all its sessions to keep its memory up to date or to gather insights from past actions and improve future performance.
 
@@ -160,11 +160,11 @@ In September, I listed five boundaries. In the ESPC version of the talk, they be
 
 These work from time to time. This is what I intend to do and what I try to hold myself to. But there are moments when I'm full of ideas and I want to finish them faster, so I don't hold myself back. I know this can become a problem, so I keep reminding myself.
 
-The focus limit is something I built into the [Seshboard](https://seshboard.app). It allowed me to set a limit of parallel agents running at the same time.
+The focus limit is something I built into [Seshboard](https://seshboard.app). It allows me to set a limit of parallel agents running at the same time.
 
-> The tool doesn't set the boundary. It makes it easier to keep it.
+> The tool doesn't set the boundary. It makes it easier to keep.
 
-The breaks needed some trial and error too. While agents run, I tried playing a game, and I tried reading a book. The book actually worked best, in two weeks, I read a whole novel just while a waiting for the agents to finish.
+The breaks needed some trial and error too. While agents run, I tried playing a game, and I tried reading a book. The book actually worked best, in two weeks, I read a whole novel just while waiting for the agents to finish.
 
 ## What about yours?
 
