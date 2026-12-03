@@ -137,7 +137,7 @@ Then I asked what people enjoy most about their work today:
 - 12%: reviewing and testing
 - 19%: none of it anymore
 
-{{< caption-new "/uploads/2026/12/image-6a827af1-0-0.webp" "Most joy as a developer&quot; (49% solving hard problems, 3% shipping fast) and &quot;What do you enjoy most today?" >}}
+{{< caption-new "/uploads/2026/12/joy-then-and-now.webp" "Most joy as a developer, then and now. Asked in two rooms: PowerAddictsNL Live and ESPC Amsterdam" >}}
 
 We hand the part we enjoy most to the agent and keep planning and reviewing, the parts we like least. Almost one in five enjoys none of it anymore.
 
