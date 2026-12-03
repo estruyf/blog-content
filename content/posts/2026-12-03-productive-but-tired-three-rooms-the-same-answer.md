@@ -2,19 +2,19 @@
 title: "Productive but tired: three rooms, the same answer"
 longTitle: ""
 customField: ""
-slug: ""
-description: ""
-date: null
-lastmod: null
-preview: "<failed to process>"
+slug: "/productive-tired-rooms-answer/"
+description: "I asked three conference rooms how a day of working with AI agents feels. Every room gave the same answer: productive, but tired."
+date: "2026-12-03T16:33:32.345Z"
+lastmod: "2026-12-03T16:33:33.196Z"
+preview: "/social/7ed12e19-1849-45f8-af49-1a0b8a3edef3.png"
 draft: false
 comments: true
 tags:
-  - AI
-  - Agents
-  - Productivity
-  - Wellbeing
-  - Speaking
+  - "AI"
+  - "Agents"
+  - "Productivity"
+  - "Wellbeing"
+  - "Speaking"
 type: "post"
 fmContentType: "post"
 ---
