@@ -47,7 +47,7 @@ The answers barely moved from one room to the next, and that struck me most.
 
 I think people all over the world experience the same thing. Three rooms can't prove that, but they are what I can show you.
 
-{{< caption-new "/uploads/2026/12/poll-results-chaos.webp" "Poll results from my three sessions" >}}
+{{< caption-new "/uploads/2026/12/poll-results-chaos.webp" "Poll results from my three sessions"  "data:image/jpeg;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoKAAYAAUAmJaQAAusmp0o0gAD+/bf43DzjN1ikbmQgmtEqnAkWRk8R+r9FBAv98OAAAA==" "2000" "1250" >}}
 
 ## Productive but tired
 
@@ -67,7 +67,7 @@ In the talk, I show this with a simple chart. The 8-hour workday assumes your fo
 
 These numbers are scary, because they show how common this feeling is among people working with AI and how close many of us are to reaching our mental limits each day. This all comes from the amount of agents we are trying to manage. The more agents, the more interruptions we face. Each interruption is a **context switch** that drains mental fuel.
 
-{{< caption-new "/uploads/2026/12/8-hours-built-humans.webp" "Can we still do an 8-hour day with AI agents?" >}}
+{{< caption-new "/uploads/2026/12/8-hours-built-humans.webp" "Can we still do an 8-hour day with AI agents?"  "data:image/jpeg;base64,UklGRjIAAABXRUJQVlA4ICYAAADQAQCdASoKAAYAAUAmJaQAAxZiYkcAAAD+/rrjjONOdjPdrZoAAA==" "2000" "1250" >}}
 
 ## Nobody takes the break our brain needs
 
@@ -77,11 +77,11 @@ Another question was: what do you do while an agent is working?
 
 My forgotten agent wasn't a one-off, then. In my case, it happened in the morning, I started an agent to create a report. During the day, I kept starting more and more sessions. In the evening, I opened my MacBook to clean up my sessions, and noticed the first one had been waiting all day. It only needed my permission to access a website. That was before I built Seshboard, now I have a better way to keep track of all my agents and what each of them needs.
 
-{{< caption-new "/uploads/2026/12/the-forgotten-agent.webp" "The forgotten agent" >}}
+{{< caption-new "/uploads/2026/12/the-forgotten-agent.webp" "The forgotten agent"  "data:image/jpeg;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoKAAYAAUAmJaQAAloKtrYAAP7+eI6zQq+uXHDqEMe2T4X0bOAAAA==" "2000" "1250" >}}
 
 Then I asked what people do while an agent works. Only 14% take a break. Everyone else checks Slack, Teams or email, starts another agent, or watches the agent work.
 
-{{< caption-new "/uploads/2026/12/chaos-beast-poll-05-while-agent-works.webp" "What do you do while an agent works?" >}}
+{{< caption-new "/uploads/2026/12/chaos-beast-poll-05-while-agent-works.webp" "What do you do while an agent works?"  "data:image/jpeg;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoKAAYAAUAmJaQAAujdV9xoAAD+/niul5SVWTYkuUVxiRAq9OfPKJlC8G2OAAAA" "2000" "1250" >}}
 
 That waiting time could be a break. Most of us fill it with more switching instead, and in the talk I show how each switch burns keeps burning the mental fuel we need to stay productive.
 
@@ -109,7 +109,7 @@ After I let an agent review all its past sessions, I asked it to do the same est
 
 **89%** of people accept a change from an agent without really reading it, at least sometimes.
 
-{{< caption-new "/uploads/2026/12/chaos-beast-poll-07-accept-without-reading.webp" "Do you accept an agent&#39;s change without really reading it?" >}}
+{{< caption-new "/uploads/2026/12/chaos-beast-poll-07-accept-without-reading.webp" "Do you accept an agent&#39;s change without really reading it?"  "data:image/jpeg;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoKAAYAAUAmJaQAAueLBCxIAAD+/pH/jO/MztUDDrqTMffXri0MmaS4Id4AZwAA" "2000" "1250" >}}
 
 AI likes to be very chatty and that gives you an overload of information. When you are tired, it becomes even harder to process everything, and you end up accepting changes without fully reading them.
 
@@ -137,7 +137,7 @@ Then I asked what people enjoy most about their work today:
 - 12%: reviewing and testing
 - 19%: none of it anymore
 
-{{< caption-new "/uploads/2026/12/joy-then-and-now.webp" "Most joy as a developer, then and now. Asked in two rooms: PowerAddictsNL Live and ESPC Amsterdam" >}}
+{{< caption-new "/uploads/2026/12/joy-then-and-now.webp" "Most joy as a developer, then and now. Asked in two rooms: PowerAddictsNL Live and ESPC Amsterdam"  "data:image/jpeg;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoKAAYAAUAmJaQAAuYbv0AA/v5YedI9nSiGY9Ow/Jf/492CBY7VCwXyiAA=" "2000" "1250" >}}
 
 We hand the part we enjoy most to the agent and keep planning and reviewing, the parts we like least. Almost one in five enjoys none of it anymore.
 
@@ -156,7 +156,7 @@ In September, I listed five boundaries. In the ESPC version of the talk, they be
 - **Real breaks.** I pause notifications for an hour. The agents keep running, but they stop calling me.
 - **A hard stop.** I schedule the next step for tomorrow at 09:00, instead of one more prompt late in the evening.
 
-{{< caption-new "/uploads/2026/12/my-boundaries.webp" "My boundaries when working with AI" >}}
+{{< caption-new "/uploads/2026/12/my-boundaries.webp" "My boundaries when working with AI"  "data:image/jpeg;base64,UklGRjgAAABXRUJQVlA4ICwAAAAwAQCdASoKAAYAAUAmJaQAA3AA/vyciHp0cTt7wKP2N3eiUWrB1XL6MAAAAA==" "2000" "1250" >}}
 
 These work from time to time. This is what I intend to do and what I try to hold myself to. But there are moments when I'm full of ideas and I want to finish them faster, so I don't hold myself back. I know this can become a problem, so I keep reminding myself.
 
