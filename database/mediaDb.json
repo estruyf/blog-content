@@ -1044,10 +1044,40 @@
         },
         "2026": {
           "12": {
+            "8-hours-built-humans.webp": {
+              "alt": "Can we still do an 8-hour day with AI agents?",
+              "caption": "Can we still do an 8-hour day with AI agents?",
+              "title": "Can we still do an 8-hour day with AI agents?"
+            },
             "blog-content-seshboard.jpg": {
               "alt": "Blog content overview in Seshboard via the canvas feature",
               "caption": "Blog content overview in Seshboard via the canvas feature",
               "title": "Blog content overview in Seshboard via the canvas feature"
+            },
+            "chaos-beast-poll-05-while-agent-works.webp": {
+              "alt": "What do you do while an agent works?",
+              "caption": "What do you do while an agent works?",
+              "title": "What do you do while an agent works?"
+            },
+            "chaos-beast-poll-07-accept-without-reading.webp": {
+              "alt": "Do you accept an agent's change without really reading it?",
+              "caption": "Do you accept an agent's change without really reading it?",
+              "title": "Do you accept an agent's change without really reading it?"
+            },
+            "image-6a827af1-0-0.webp": {
+              "alt": "Most joy as a developer\" (49% solving hard problems, 3% shipping fast) and \"What do you enjoy most today?",
+              "caption": "Most joy as a developer\" (49% solving hard problems, 3% shipping fast) and \"What do you enjoy most today?",
+              "title": "Most joy as a developer\" (49% solving hard problems, 3% shipping fast) and \"What do you enjoy most today?"
+            },
+            "my-boundaries.webp": {
+              "alt": "My boundaries when working with AI",
+              "caption": "My boundaries when working with AI",
+              "title": "My boundaries when working with AI"
+            },
+            "poll-results-chaos.webp": {
+              "alt": "Poll results from my three sessions",
+              "caption": "Poll results from my three sessions",
+              "title": "Poll results from my three sessions"
             },
             "pr-dashboard-seshboard.jpg": {
               "alt": "PR dashboard in Seshboard via the canvas featurea",
@@ -1058,6 +1088,11 @@
               "alt": "Demo Time slides overview in Seshboard via the canvas featurea",
               "caption": "Demo Time slides overview in Seshboard via the canvas featurea",
               "title": "Demo Time slides overview in Seshboard via the canvas featurea"
+            },
+            "the-forgotten-agent.webp": {
+              "alt": "The forgotten agent",
+              "caption": "The forgotten agent",
+              "title": "The forgotten agent"
             }
           },
           "01": {
