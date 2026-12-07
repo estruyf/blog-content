@@ -23,7 +23,7 @@ Another day, another email from GitHub telling me I'm running out of GitHub Acti
 
 {{< caption-new "/uploads/2025/10/hitting-the-budget-limit.webp" "Hitting my GitHub Actions Storage limit"  "data:image/jpeg;base64,UklGRpgAAABXRUJQVlA4WAoAAAAQAAAACQAACQAAQUxQSC0AAAABL6CQbQTI320Ep/JqREScRYZCSFaomwx+ADm8CSCG/IUiiOh/jKQzoF/K3RcAVlA4IEQAAADQAQCdASoKAAoAAUAmJaQAAup3/vX4AAD+/dihepDnXw09oWPf4wWSnDiwp2K9MYMTba2GvjKXe54HFeTZUp0pLAAAAA==" "1200" "1151" >}}
 
-After creating [scripts to monitor](/monitor-github-actions-storage-usage-script/) and [clean up artifacts](/cleanup-old-github-actions-artifacts-script/), I realised what was really missing: a proper dashboard. So I decided to build one using GitHub Spark and GitHub Copilot. Here's how it all came together.
+After creating [scripts to monitor](/monitor-github-actions-storage-usage-script/) and [clean up artifacts](/clean-github-actions-artifacts-script/), I realised what was really missing: a proper dashboard. So I decided to build one using GitHub Spark and GitHub Copilot. Here's how it all came together.
 
 {{< caption-new "/uploads/2025/10/gh-cleaner.webp" "GitHub Actions artifacts Cleaner"  "data:image/jpeg;base64,UklGRpAAAABXRUJQVlA4WAoAAAAQAAAACQAABwAAQUxQSC4AAAABL6CmbQOGP8CcYdJBIyLi5AYKItmgHhL8AujwRgAZ9A+kQUT/Y0ieAehHufsCVlA4IDwAAACQAQCdASoKAAgAAUAmJaQAAudZfggA/v2ZF4Tr3Bm4tWutyDENIZvmwgbHV7ZDC9o4BlOjw6NvwcAAAAA=" "2584" "2104" >}}
 

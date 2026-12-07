@@ -18,7 +18,7 @@ comments: true
 
 This article is an addition to my previous one about how to automate the publication process of your JavaScript file to Office 365 public CDN.
 
-> **Related article**: [Automate publishing of your SharePoint Framework scripts to Office 365 public CDN](Automate%20publishing%20of%20your%20SharePoint%20Framework%20scripts%20to%20Office%20365%20public%20CDN)
+> **Related article**: [Automate publishing of your SharePoint Framework scripts to Office 365 public CDN](/automate-publishing-of-your-sharepoint-framework-scripts-to-office-365-public-cdn/)
 
 Not long after I had published my previous article, I got the following question on Twitter:
 

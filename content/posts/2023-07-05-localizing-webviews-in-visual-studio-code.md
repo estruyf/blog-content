@@ -16,7 +16,7 @@ tags:
 type: post
 ---
 
-In the [previous post](/localization-visual-studio-code/), I showed how to localize the extension commands/settings and code. In this post, I want to show how to localize the webviews in Visual Studio Code extensions, as this is a bit more complicated and not yet documented.
+In the [previous post](/localization-visual-studio-code-extensions/), I showed how to localize the extension commands/settings and code. In this post, I want to show how to localize the webviews in Visual Studio Code extensions, as this is a bit more complicated and not yet documented.
 
 First, webviews allow you to create fully customizable views for your extensions. I like to use them for [Front Matter CMS](https://frontmatter.codes) to display the content/media/... dashboards. The webviews are created with HTML, CSS, and JavaScript. Developing webviews is like web application development running within Visual Studio Code.
 

@@ -101,7 +101,7 @@ In order to be able to run the code, there are a number of app settings required
 *   **searchIndex**: name of the search index;
 *   **searchKey**: the API Key that can be retrieved via the Azure Portal search service settings;
 *   **wpSrvUrl**: this is the URL to the Wordpress API service: https://public-api.wordpress.com;
-*   **wpSrcEndpoint**: the service endpoint, in my case this is: "/rest/v1.1/sites/www.eliostruyf.com/posts/?number=1&order_by=date&fields=ID,title,URL,content,date,excerpt,slug,author,status,tags";
+*   **wpSrcEndpoint**: the service endpoint, in my case this is: `"/rest/v1.1/sites/www.eliostruyf.com/posts/?number=1&order_by=date&fields=ID,title,URL,content,date,excerpt,slug,author,status,tags";`
 *   **sendgridKey**: the Sendgrid API key that can be used to send emails;
 *   **mailto**: the person to who you want to send the mail;
 *   <div>**mailFrom**: mail from address.</div>

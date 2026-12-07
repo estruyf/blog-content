@@ -54,7 +54,7 @@ A great example was when it found a classic null-check issue. It reported:
 
 > If `AttendeeService.getAttendeeByAttendeeId` returns null/undefined for an unknown `attendeeIdCode`, the subsequent access to `attendee.id`, `attendee.name`, etc. will throw and be caught as a 500. That’s both a runtime risk and the wrong status code for “not found”.
 
-{{< caption-new "/uploads/2025/11/CodeRabbit-review.webp" "Code review suggestion by CodeRabbit"  "data:image/jpeg;base64,UklGRpoAAABXRUJQVlA4WAoAAAAQAAAACQAACgAAQUxQSCwAAAABJ6CQbQTIn2kOI7pHIyLixEIhJCvUTQZvEvgKpJA/WQQR/Y+pqjMg/lzSAlZQOCBIAAAA0AEAnQEqCgALAAFAJiWkAALnYWMnzAAA/vtkk2EtZV9jvE4K7fV9nV90/bdi2J3IQt4whoL9X2sgDrmLqegzCQ3I3OLWAAAA" "3348" "3756" >}}
+{{< caption-new "/uploads/2025/11/coderabbit-review.webp" "Code review suggestion by CodeRabbit"  "data:image/jpeg;base64,UklGRpoAAABXRUJQVlA4WAoAAAAQAAAACQAACgAAQUxQSCwAAAABJ6CQbQTIn2kOI7pHIyLixEIhJCvUTQZvEvgKpJA/WQQR/Y+pqjMg/lzSAlZQOCBIAAAA0AEAnQEqCgALAAFAJiWkAALnYWMnzAAA/vtkk2EtZV9jvE4K7fV9nV90/bdi2J3IQt4whoL9X2sgDrmLqegzCQ3I3OLWAAAA" "3348" "3756" >}}
 
 {{< blockquote type="tip" text="This is a crucial point for API design. A `500 Internal Server Error` tells the client 'something broke on our end,' which is inaccurate and unhelpful. The correct response is a `404 Not Found`, which clearly communicates that the requested resource doesn't exist." >}}
 

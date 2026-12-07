@@ -23,7 +23,7 @@ You can of course query data on the Delve page itself, but most of our users alw
 
 ## Solution
 
-The solution is really easy. A couple of months ago I wrote a post about how you could dynamically change the result source in a search center ([read more](Dynamically%20Changing%20the%20Result%20Source%20in%20a%20SharePoint%202013%20Search%20Center)). This was achieved by overriding the default **Srch.U.fillKeywordQuery** function, manipulating some parameters and doing a call to the original **fillKeywordQuery** function.
+The solution is really easy. A couple of months ago I wrote a post about how you could dynamically change the result source in a search center ([read more](/dynamically-changing-result-source-sharepoint-2013-search-center/)). This was achieved by overriding the default **Srch.U.fillKeywordQuery** function, manipulating some parameters and doing a call to the original **fillKeywordQuery** function.
 
 The same approach can be used to query data from Office Graph. What you need to do is adding a query property to the submitted query. The property to add is the **GraphQuery** property, the property can contain various values (you can check them out on the following [MSDN page](http://elst.es/OGraphAPI)). The GraphQuery property always needs an actor, the action is not always needed.
 

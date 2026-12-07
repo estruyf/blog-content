@@ -106,7 +106,7 @@ If you are adding new property mappings to you display templates, it can happen 
 
 *   When people result managed properties get returned as empty like AccountName, CellPhone, .... You have to add the following managed properties to your display template mappings: **ServiceApplicationID** and **UserProfile_GUID**.
 
-> **Info**: Read more about the people managed property mappings issue here: [Important managed properties for rendering people results](https://www.eliostruyf.com/important-managed-properties-for-rendering-people-results/http:/www.eliostruyf.com/important-managed-properties-for-rendering-people-results/).
+> **Info**: Read more about the people managed property mappings issue here: [Important managed properties for rendering people results](/important-managed-properties-for-rendering-people-results/).
 
 
 ## Watch out when downloading templates from SharePoint Online
