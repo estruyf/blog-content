@@ -43,7 +43,7 @@ That last step is one reason I like the browser approach. The app shows its usua
 
 In code, the tool is a thin wrapper around what your solution already does. Here’s a simplified version of a tool that translates the current page:
 
-```typescript
+```typescript wrap
 await document.modelContext.registerTool({
   name: "translatePage",
   description: "Translate the current SharePoint page to the target language",
@@ -82,19 +82,19 @@ Right now, WebMCP is behind a flag in Chrome and Microsoft Edge. To enable it:
 
 You can start with a prompt that asks the agent to discover the tools:
 
-```text
+```text wrap
 Which WebMCP tools are available on the SharePoint page at https://<your-sharepoint-site>? Describe what each tool does and which inputs it needs.
 ```
 
 When you know which tools are available, you can ask the agent to use them:
 
-```text
+```text wrap
 Translate this page to Dutch and French. Leave the translations as drafts so I can review them before they get published.
 ```
 
 Or, for a document folder:
 
-```text
+```text wrap
 Translate all documents in the "Contracts/2026" folder to German. Tell me the job ID when it has started.
 ```
 
@@ -130,7 +130,7 @@ SPFx does the heavy lifting for you. You request the permission to your API in t
 
 A WebMCP tool can use that same client. Here’s a simplified example of a tool that starts the translation of a folder:
 
-```typescript
+```typescript wrap
 const client = await this.context.aadHttpClientFactory.getClient("api://translator-api");
 
 await document.modelContext.registerTool({
