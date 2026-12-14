@@ -30,15 +30,15 @@ I had a plan for it too. I wanted to turn a few keys into shortcuts for [Seshboa
 
 The keyboard comes well packed, with a separate accessory box on top. NuPhy also sent the Mono wrist rest, which comes in its own box.
 
-{{< caption-new "/uploads/2026/12/nuphy-air100-boxes.webp" "NuPhy Air100 boxes" >}}
+{{< caption-new "/uploads/2026/12/nuphy-air100-boxes.webp" "NuPhy Air100 boxes"  "data:image/jpeg;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoKAA0AAUAmJbACdLoAAwkKyLY/4AAA/CJIa0Q2zHz6V5kvk7OSuD8FrGt1prmn6jCqU4D+9PGwra+wfPfmdD30b4Fo8uWy+UKvHTa5GK8BRx3v/SDp7wWmMALVNe+LIeP5PTZNqYaE8f1kkkrjZAAA" "1500" "2000" >}}
 
 The first thing I noticed was the look. White keycaps with a few colour accents: a teal Escape key, and a yellow and red key in the top right corner.
 
-{{< caption-new "/uploads/2026/12/nuphy-air100-unboxed.webp" "What&#39;s in the box" >}}
+{{< caption-new "/uploads/2026/12/nuphy-air100-unboxed.webp" "What&#39;s in the box"  "data:image/jpeg;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAgCdASoKAAgAAUAmJZgCdLoBJgLf/A9h4b5UHwAA/vuUv9//NT1olk3jtIlz4chQeN4wRP/Men2UC8gL6K89jATE6N2g3GUJFWaVZnXjGqeiuXtZUvUqZ3VvtvUJAAA=" "2000" "1500" >}}
 
 It is a full-size layout with a numpad, but it still looks slim on the desk. Here is a comparison with the Apple keyboard.
 
-{{< caption-new "/uploads/2026/12/nuphy-air100-vs-apple-keyboard.webp" "Apple keyboard comparison in size" >}}
+{{< caption-new "/uploads/2026/12/nuphy-air100-vs-apple-keyboard.webp" "Apple keyboard comparison in size"  "data:image/jpeg;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoKAAYAAUAmJYgCdAEQXFccWPAA/ut5i+kScv+gpw5nxEe0O1BsG8FP6pf/2oL/epAvVTP2l9wXzV01r1v91t/Z7E9QAA==" "2000" "1260" >}}
 
 In the box, there were also a couple of accessories:
 
@@ -57,7 +57,7 @@ Once you opened the configuration on the site, you can remap keys, create macros
 
 The first thing it did was offer a firmware update. My keyboard shipped with version 1.0.2.6, and the update to 1.0.6.6 ran straight from the browser.
 
-{{< caption-new "/uploads/2026/12/nuphy-air100-io.webp" "NuPhyIO: configure the keyboard via the website" >}}
+{{< caption-new "/uploads/2026/12/nuphy-air100-io.webp" "NuPhyIO: configure the keyboard via the website"  "data:image/jpeg;base64,UklGRoAAAABXRUJQVlA4WAoAAAAQAAAACQAABgAAQUxQSCkAAAABLyAgIf5vlQvciIiYNqgFAIRpECyC9aeQQv5AIUT0PzoijgFgfi4iCwBWUDggMAAAALABAJ0BKgoABwABQCYlpAAC51kEhgAA/v1IOusi9/haxDNLmfyIfZZdimGI+AAAAA==" "4080" "3042" >}}
 
 ## Typing and build quality
 
@@ -67,7 +67,7 @@ The case is light gray aluminium (which they call nova white), and the keyboard 
 
 You can set the keyboard at different angles with the feet on the back. For me, **8° is perfect**. The **downside** is my felt desk mat. When I push the keyboard a bit backwards, the feet fold in and the keyboard drops back down. On a hard desk you will not have this issue. That is why I went back to the default 4° angle, and I have gotten used to it.
 
-{{< caption-new "/uploads/2026/12/nuphy-air100-desk.webp" "The keyboard combined with the wrist rest" >}}
+{{< caption-new "/uploads/2026/12/nuphy-air100-desk.webp" "The keyboard combined with the wrist rest"  "data:image/jpeg;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoKAAgAAUAmJbACdLoAAv43uokHAAD9A2X77pMem5+KoW3wWu1bk6psfELKTkKhRA/1IT5/h2VzJ5bgSeR+rIkY7I/zj1s1RO88iL3+5NvWKVB5sbNCD3sDAAA=" "2000" "1500" >}}
 
 ### The wrist rest
 
@@ -84,7 +84,7 @@ This is where the keyboard really earns its spot on my desk. I turned the yellow
 | Orange key (top right) | Opens the Seshboard quick panel |
 | FN 2 + knob press | Locks my Mac |
 
-{{< caption-new "/uploads/2026/12/nuphy-air100-seshboard-keys.webp" "Keyboard configuration" >}}
+{{< caption-new "/uploads/2026/12/nuphy-air100-seshboard-keys.webp" "Keyboard configuration"  "data:image/jpeg;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoKAAYAAUAmJYgCdAEQzYcZRHWAAP76D9PDJbJ/J7qBJ8fIRJvTfSZdVCm9CUw2Tx5hEhMeUz2wm+LM7rE1B2A9qB2NK7T8Mca5+AAA" "2400" "1350" >}}
 
 ### How it works
 
