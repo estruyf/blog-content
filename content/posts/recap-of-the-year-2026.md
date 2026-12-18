@@ -12,6 +12,10 @@ comments: true
 tags:
   - "personal"
   - "recap"
+  - "AI"
+  - "Claude Code"
+  - "VSCode"
+  - "cycling"
 type: "post"
 ---
 
